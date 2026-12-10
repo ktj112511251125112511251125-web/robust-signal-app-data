@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-09T07:45:12+00:00",
+  "generated_at": "2026-12-10T06:19:07+00:00",
   "strategy": {
     "id": "ROBUST_SMA165_CRASH23",
     "name": "ROBUST TQQQ / QLD / QQQ / CASH",
@@ -15,8 +15,8 @@
     "volatility_threshold": 0.25
   },
   "today": {
-    "signal_date": "2026-12-08",
-    "next_execution_date": "2026-12-09",
+    "signal_date": "2026-12-09",
+    "next_execution_date": "2026-12-10",
     "score": 0,
     "target": "CASH",
     "action": "EXIT_TO_CASH",
@@ -25,55 +25,55 @@
   "conditions": {
     "trend": {
       "ok": false,
-      "qqq_close": 649.72998046875,
-      "sma165": 703.6626350171638
+      "qqq_close": 653.6900024414062,
+      "sma165": 703.7696196584991
     },
     "momentum": {
       "ok": false,
-      "return_120d": -0.09880582105093838
+      "return_120d": -0.11548397758544271
     },
     "volatility": {
       "ok": false,
-      "annualized_40d": 0.37441305508531947
+      "annualized_40d": 0.3751158798478805
     },
-    "drawdown_252d": -0.1447094707658978,
+    "drawdown_252d": -0.13949658327326853,
     "crash_override": false,
     "fast_reentry": false,
-    "fast_momentum_10d": -0.0019969106947786974
+    "fast_momentum_10d": 0.02443195024596756
   },
   "market_prices": {
-    "QQQ": 649.72998046875,
-    "QLD": 71.29000091552734,
-    "TQQQ": 48.189998626708984
+    "QQQ": 653.6900024414062,
+    "QLD": 72.19000244140625,
+    "TQQQ": 49.119998931884766
   },
   "account": {
-    "portfolio_value": 12409.49993133545,
+    "portfolio_value": 12455.999946594238,
     "cash": 10000.0,
     "positions": {
       "QQQ": {
         "shares": 0.0,
         "avg_price": 0.0,
-        "market_price": 649.72998046875,
+        "market_price": 653.6900024414062,
         "market_value": 0.0
       },
       "QLD": {
         "shares": 0.0,
         "avg_price": 0.0,
-        "market_price": 71.29000091552734,
+        "market_price": 72.19000244140625,
         "market_value": 0.0
       },
       "TQQQ": {
         "shares": 50.0,
         "avg_price": 50.0,
-        "market_price": 48.189998626708984,
-        "market_value": 2409.499931335449
+        "market_price": 49.119998931884766,
+        "market_value": 2455.9999465942383
       }
     },
     "current_weights": {
       "QQQ": 0.0,
       "QLD": 0.0,
-      "TQQQ": 0.1941657556442849,
-      "CASH": 0.805834244355715
+      "TQQQ": 0.19717404922322324,
+      "CASH": 0.8028259507767768
     }
   },
   "target": {
@@ -94,8 +94,8 @@
       "side": "SELL",
       "ticker": "TQQQ",
       "shares": 50.0,
-      "estimated_price": 48.189998626708984,
-      "estimated_value": 2409.499931335449,
+      "estimated_price": 49.119998931884766,
+      "estimated_value": 2455.9999465942383,
       "note": "전량 매도"
     }
   ]
