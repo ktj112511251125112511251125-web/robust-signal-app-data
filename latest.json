@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-23T21:23:45+00:00",
+  "generated_at": "2026-12-24T03:28:15+00:00",
   "strategy": {
     "id": "ROBUST_SMA165_CRASH23",
     "name": "ROBUST TQQQ / QLD / QQQ / CASH",
@@ -18,28 +18,28 @@
     "signal_date": "2026-12-23",
     "next_execution_date": "2026-12-24",
     "score": 0,
-    "target": "TQQQ",
-    "action": "BUY_MORE",
-    "reason": "약화 확인 1/2: 아직 기존 단계 유지"
+    "target": "QLD",
+    "action": "ROTATE / REBALANCE",
+    "reason": "약화 2일 확인: TQQQ → QLD 한 단계 위험축소"
   },
   "conditions": {
     "trend": {
       "ok": false,
       "qqq_close": 677.260009765625,
-      "sma165": 702.6238392223012
+      "sma165": 702.6855635209517
     },
     "momentum": {
       "ok": false,
-      "return_120d": -0.04694228158497726
+      "return_120d": -0.06041772617294228
     },
     "volatility": {
       "ok": false,
-      "annualized_40d": 0.3930392290439836
+      "annualized_40d": 0.3940364530048706
     },
     "drawdown_252d": -0.10691366295826676,
     "crash_override": false,
-    "fast_reentry": true,
-    "fast_momentum_10d": 0.04419058119172492
+    "fast_reentry": false,
+    "fast_momentum_10d": 0.037864923009607976
   },
   "market_prices": {
     "QQQ": 677.260009765625,
@@ -79,24 +79,32 @@
   "target": {
     "shares": {
       "QQQ": 0.0,
-      "QLD": 0.0,
-      "TQQQ": 234.0
+      "QLD": 163.0,
+      "TQQQ": 0.0
     },
     "weights": {
       "QQQ": 0.0,
-      "QLD": 0.0,
-      "TQQQ": 0.99089391653517,
-      "CASH": 0.009106083464830031
+      "QLD": 0.9900008227188766,
+      "TQQQ": 0.0,
+      "CASH": 0.0099991772811234
     }
   },
   "orders": [
     {
-      "side": "BUY",
+      "side": "SELL",
       "ticker": "TQQQ",
-      "shares": 184.0,
+      "shares": 50.0,
       "estimated_price": 53.720001220703125,
-      "estimated_value": 9884.480224609375,
-      "note": "목표비중 맞춤 추가매수"
+      "estimated_value": 2686.0000610351562,
+      "note": "전량 매도"
+    },
+    {
+      "side": "BUY",
+      "ticker": "QLD",
+      "shares": 163.0,
+      "estimated_price": 77.05000305175781,
+      "estimated_value": 12559.150497436523,
+      "note": "신규 매수"
     }
   ]
 }
