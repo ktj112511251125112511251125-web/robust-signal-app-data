@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-30T22:13:48+00:00",
+  "generated_at": "2026-12-31T03:44:57+00:00",
   "strategy": {
     "id": "ROBUST_SMA165_CRASH23",
     "name": "ROBUST TQQQ / QLD / QQQ / CASH",
@@ -26,7 +26,7 @@
     "trend": {
       "ok": false,
       "qqq_close": 669.6300048828125,
-      "sma165": 702.7942353219697
+      "sma165": 702.7942331025095
     },
     "momentum": {
       "ok": false,
