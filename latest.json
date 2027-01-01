@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-31T21:57:44+00:00",
+  "generated_at": "2027-01-01T03:51:35+00:00",
   "strategy": {
     "id": "ROBUST_SMA165_CRASH23",
     "name": "ROBUST TQQQ / QLD / QQQ / CASH",
@@ -34,7 +34,7 @@
     },
     "volatility": {
       "ok": false,
-      "annualized_40d": 0.38287809524488187
+      "annualized_40d": 0.3828780952448823
     },
     "drawdown_252d": -0.12635093032476097,
     "crash_override": false,
